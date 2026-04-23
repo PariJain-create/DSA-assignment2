@@ -1,0 +1,19 @@
+Appended 10 | Size: 1, Capacity: 2
+Appended 20 | Size: 2, Capacity: 2
+Resizing from 2 to 4
+Appended 30 | Size: 3, Capacity: 4
+Array Elements: 10 20 30 
+
+Popped 30 | Size: 2
+Array Elements: 10 20 
+
+Inserted 5 at beginning
+Inserted 10 at end
+Inserted 15 at end
+List: 5 -> 10 -> 15 -> None
+
+Deleted value 10
+List: 5 -> 15 -> None
+
+Inserted 4 after 2
+Doubly List: 1 <-> 2 <-> 4 <-> 3 <-> None
